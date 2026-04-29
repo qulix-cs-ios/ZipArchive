@@ -1,5 +1,5 @@
 PODS:
-  - SSZipArchive (2.6.1)
+  - SSZipArchive (2.6.1.1)
 
 DEPENDENCIES:
   - SSZipArchive (from `..`)
@@ -9,8 +9,8 @@ EXTERNAL SOURCES:
     :path: ".."
 
 SPEC CHECKSUMS:
-  SSZipArchive: b8432bff6eda5ebcdda3c66b43cd73c407212abf
+  SSZipArchive: 236279d3ab8b5613c2ae6972961f51adace038a5
 
-PODFILE CHECKSUM: f72aa12c216b9028a1e05f38d3c62c3f6f602c06
+PODFILE CHECKSUM: 8a2c80f79efa8a2a6e3ad0b6286f76110dd51ad7
 
 COCOAPODS: 1.16.2

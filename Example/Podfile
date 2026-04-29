@@ -8,19 +8,19 @@ abstract_target 'core' do
   pod 'SSZipArchive', :path => '..'
 
   target 'ObjectiveCExample' do
-    platform :ios, '15.5'
+    platform :ios, '15.0'
   end
 
   target 'ObjectiveCExampleTests_iOS' do
-    platform :ios, '15.5'
+    platform :ios, '15.0'
   end
 
   target 'ObjectiveCExampleTests_macOS' do
-    platform :osx, '10.15'
+    platform :osx, '11.0'
   end
 
   target 'ObjectiveCExampleTests_tvOS' do
-    platform :tvos, '15.4'
+    platform :tvos, '15.0'
   end
 
   target 'ObjectiveCExampleTests_visionOS' do
@@ -28,15 +28,15 @@ abstract_target 'core' do
   end
 
   target 'ObjectiveCExampleTests_watchOS' do
-    platform :watchos, '8.4'
+    platform :watchos, '8.0'
   end
 
   target 'SwiftExample' do
-    platform :ios, '15.5'
+    platform :ios, '15.0'
   end
   
   target 'SwiftExample_macOS' do
-    platform :osx, '10.15'
+    platform :osx, '11.0'
   end
   
 end
